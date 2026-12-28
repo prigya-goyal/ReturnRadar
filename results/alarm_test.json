@@ -1,0 +1,11 @@
+{
+  "stores": 20,
+  "problems": 200,
+  "found": 183,
+  "false_alarms": 20,
+  "median_days_to_alarm": 4.0,
+  "median_days_before_review": 5.0,
+  "later_than_review": 44,
+  "place_right": 175,
+  "reason_right": 180
+}

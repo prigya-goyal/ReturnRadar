@@ -1,0 +1,451 @@
+brand,product_type,price_band,purchases,returns
+Brand A,Jeans,10 to 20,1081,697
+Brand A,Jeans,20 to 30,665,473
+Brand A,Jeans,30 to 50,422,296
+Brand A,Jeans,under 10,68,51
+Brand A,Type A,10 to 20,368,183
+Brand A,Type A,20 to 30,74,45
+Brand A,Type A,under 10,154,59
+Brand A,Type B,10 to 20,3437,2041
+Brand A,Type B,20 to 30,2308,1495
+Brand A,Type B,30 to 50,3635,2627
+Brand A,Type B,50 and more,463,371
+Brand A,Type B,under 10,222,128
+Brand A,Type C,10 to 20,22,14
+Brand A,Type C,20 to 30,213,129
+Brand A,Type C,30 to 50,475,340
+Brand A,Type C,50 and more,95,72
+Brand A,Type D,10 to 20,232,112
+Brand A,Type D,20 to 30,874,421
+Brand A,Type D,30 to 50,7,5
+Brand A,Type D,under 10,12,7
+Brand A,Type E,10 to 20,173,86
+Brand A,Type E,20 to 30,510,258
+Brand A,Type E,30 to 50,76,48
+Brand A,Type E,under 10,32,19
+Brand A,Type F,10 to 20,163,94
+Brand A,Type F,20 to 30,9,5
+Brand A,Type F,under 10,74,36
+Brand A,Type G,10 to 20,407,189
+Brand A,Type G,20 to 30,204,103
+Brand A,Type G,under 10,42,17
+Brand A,Type H,10 to 20,1223,510
+Brand A,Type H,20 to 30,27,9
+Brand A,Type H,under 10,1473,564
+Brand A,Type I,10 to 20,816,492
+Brand A,Type I,20 to 30,868,544
+Brand A,Type I,30 to 50,12,6
+Brand A,Type I,under 10,24,16
+Brand A,Type J,10 to 20,4665,2324
+Brand A,Type J,20 to 30,2301,1224
+Brand A,Type J,30 to 50,818,570
+Brand A,Type J,50 and more,442,303
+Brand A,Type J,under 10,4549,1741
+Brand B,Jeans,10 to 20,10762,6923
+Brand B,Jeans,20 to 30,17048,10894
+Brand B,Jeans,30 to 50,6752,4816
+Brand B,Jeans,under 10,118,82
+Brand B,Type A,10 to 20,7253,4066
+Brand B,Type A,20 to 30,939,657
+Brand B,Type A,30 to 50,65,48
+Brand B,Type A,under 10,8686,3703
+Brand B,Type B,10 to 20,24027,16443
+Brand B,Type B,20 to 30,24068,17001
+Brand B,Type B,30 to 50,41137,32039
+Brand B,Type B,50 and more,12592,10308
+Brand B,Type B,under 10,3918,2411
+Brand B,Type C,10 to 20,1327,789
+Brand B,Type C,20 to 30,3196,1922
+Brand B,Type C,30 to 50,7736,5290
+Brand B,Type C,50 and more,3675,2604
+Brand B,Type C,under 10,30,13
+Brand B,Type D,10 to 20,5405,2797
+Brand B,Type D,20 to 30,11362,5959
+Brand B,Type D,30 to 50,1552,838
+Brand B,Type D,under 10,1427,688
+Brand B,Type E,10 to 20,8909,4860
+Brand B,Type E,20 to 30,13461,7773
+Brand B,Type E,30 to 50,2197,1267
+Brand B,Type E,under 10,748,412
+Brand B,Type F,10 to 20,5286,2452
+Brand B,Type F,20 to 30,1303,750
+Brand B,Type F,30 to 50,148,64
+Brand B,Type F,under 10,2193,929
+Brand B,Type G,10 to 20,5450,2545
+Brand B,Type G,20 to 30,3247,1548
+Brand B,Type G,30 to 50,539,246
+Brand B,Type G,under 10,1054,500
+Brand B,Type H,10 to 20,15764,7568
+Brand B,Type H,20 to 30,1275,607
+Brand B,Type H,30 to 50,76,35
+Brand B,Type H,50 and more,47,22
+Brand B,Type H,under 10,11424,4830
+Brand B,Type I,10 to 20,7875,5063
+Brand B,Type I,20 to 30,11763,7579
+Brand B,Type I,30 to 50,2916,1915
+Brand B,Type I,under 10,647,370
+Brand B,Type J,10 to 20,89994,46489
+Brand B,Type J,20 to 30,65685,39451
+Brand B,Type J,30 to 50,33563,21290
+Brand B,Type J,50 and more,15510,11057
+Brand B,Type J,under 10,71845,25116
+Brand C,Jeans,10 to 20,1936,1386
+Brand C,Jeans,20 to 30,2019,1456
+Brand C,Jeans,30 to 50,1366,985
+Brand C,Jeans,under 10,73,48
+Brand C,Type A,10 to 20,405,233
+Brand C,Type A,20 to 30,37,20
+Brand C,Type A,under 10,1296,529
+Brand C,Type B,10 to 20,2295,1543
+Brand C,Type B,20 to 30,1740,1204
+Brand C,Type B,30 to 50,2195,1674
+Brand C,Type B,50 and more,613,514
+Brand C,Type B,under 10,245,169
+Brand C,Type C,20 to 30,154,111
+Brand C,Type C,30 to 50,918,609
+Brand C,Type C,50 and more,375,302
+Brand C,Type D,10 to 20,360,195
+Brand C,Type D,20 to 30,808,392
+Brand C,Type D,30 to 50,5,3
+Brand C,Type D,under 10,172,77
+Brand C,Type E,10 to 20,37,28
+Brand C,Type E,20 to 30,247,166
+Brand C,Type F,10 to 20,171,91
+Brand C,Type F,20 to 30,69,49
+Brand C,Type F,under 10,153,62
+Brand C,Type G,10 to 20,81,34
+Brand C,Type G,20 to 30,75,33
+Brand C,Type H,10 to 20,493,247
+Brand C,Type H,20 to 30,23,11
+Brand C,Type H,under 10,752,278
+Brand C,Type I,10 to 20,981,587
+Brand C,Type I,20 to 30,1604,1006
+Brand C,Type I,30 to 50,104,88
+Brand C,Type I,under 10,107,83
+Brand C,Type J,10 to 20,4369,2335
+Brand C,Type J,20 to 30,2549,1546
+Brand C,Type J,30 to 50,1183,823
+Brand C,Type J,50 and more,1260,972
+Brand C,Type J,under 10,1490,668
+Brand D,Jeans,10 to 20,6881,4620
+Brand D,Jeans,20 to 30,2745,1830
+Brand D,Jeans,30 to 50,52,37
+Brand D,Jeans,under 10,13,6
+Brand D,Type A,10 to 20,683,361
+Brand D,Type A,20 to 30,14,8
+Brand D,Type A,under 10,986,465
+Brand D,Type B,10 to 20,900,587
+Brand D,Type B,20 to 30,603,423
+Brand D,Type B,30 to 50,3,1
+Brand D,Type B,under 10,127,85
+Brand D,Type C,10 to 20,221,118
+Brand D,Type C,20 to 30,1312,764
+Brand D,Type C,30 to 50,594,393
+Brand D,Type C,50 and more,63,42
+Brand D,Type D,10 to 20,3190,1564
+Brand D,Type D,20 to 30,294,146
+Brand D,Type D,under 10,532,236
+Brand D,Type E,10 to 20,546,304
+Brand D,Type E,20 to 30,302,190
+Brand D,Type E,30 to 50,35,20
+Brand D,Type E,under 10,9,4
+Brand D,Type F,10 to 20,408,233
+Brand D,Type F,20 to 30,7,6
+Brand D,Type F,under 10,181,68
+Brand D,Type G,10 to 20,785,350
+Brand D,Type G,20 to 30,70,36
+Brand D,Type G,under 10,121,54
+Brand D,Type H,10 to 20,347,154
+Brand D,Type H,20 to 30,5,1
+Brand D,Type H,under 10,600,233
+Brand D,Type I,10 to 20,3070,1953
+Brand D,Type I,20 to 30,2534,1548
+Brand D,Type I,30 to 50,52,23
+Brand D,Type I,under 10,43,24
+Brand D,Type J,10 to 20,3305,1851
+Brand D,Type J,20 to 30,1550,941
+Brand D,Type J,30 to 50,1221,859
+Brand D,Type J,50 and more,154,113
+Brand D,Type J,under 10,1439,719
+Brand E,Jeans,10 to 20,2595,1840
+Brand E,Jeans,20 to 30,3753,2636
+Brand E,Jeans,under 10,107,66
+Brand E,Type A,10 to 20,1142,627
+Brand E,Type A,20 to 30,24,15
+Brand E,Type A,under 10,662,281
+Brand E,Type B,10 to 20,2376,1455
+Brand E,Type B,20 to 30,577,365
+Brand E,Type B,under 10,610,318
+Brand E,Type C,10 to 20,31,18
+Brand E,Type C,20 to 30,593,345
+Brand E,Type C,30 to 50,536,400
+Brand E,Type C,50 and more,234,157
+Brand E,Type C,under 10,18,10
+Brand E,Type D,10 to 20,1343,720
+Brand E,Type D,20 to 30,95,51
+Brand E,Type D,under 10,257,142
+Brand E,Type E,10 to 20,2259,1333
+Brand E,Type E,20 to 30,658,373
+Brand E,Type E,30 to 50,2,2
+Brand E,Type E,under 10,2,0
+Brand E,Type F,10 to 20,716,422
+Brand E,Type F,20 to 30,1,0
+Brand E,Type F,under 10,803,349
+Brand E,Type G,10 to 20,1598,869
+Brand E,Type G,20 to 30,385,186
+Brand E,Type G,under 10,203,111
+Brand E,Type H,10 to 20,3820,1630
+Brand E,Type H,under 10,4778,1892
+Brand E,Type I,10 to 20,1976,1317
+Brand E,Type I,20 to 30,1311,946
+Brand E,Type I,under 10,58,36
+Brand E,Type J,10 to 20,8786,4516
+Brand E,Type J,20 to 30,1683,1009
+Brand E,Type J,30 to 50,958,713
+Brand E,Type J,50 and more,54,51
+Brand E,Type J,under 10,5452,2325
+Brand F,Jeans,10 to 20,2271,1331
+Brand F,Jeans,20 to 30,3127,2107
+Brand F,Jeans,30 to 50,14,9
+Brand F,Jeans,under 10,20,16
+Brand F,Type A,10 to 20,3,3
+Brand F,Type A,under 10,70,38
+Brand F,Type B,10 to 20,2346,1505
+Brand F,Type B,20 to 30,2007,1388
+Brand F,Type B,30 to 50,7,5
+Brand F,Type B,under 10,377,227
+Brand F,Type C,10 to 20,188,103
+Brand F,Type C,20 to 30,793,466
+Brand F,Type C,30 to 50,455,302
+Brand F,Type C,50 and more,340,245
+Brand F,Type C,under 10,4,4
+Brand F,Type D,10 to 20,1993,968
+Brand F,Type D,20 to 30,696,362
+Brand F,Type D,under 10,256,105
+Brand F,Type E,10 to 20,2389,1293
+Brand F,Type E,20 to 30,537,323
+Brand F,Type E,30 to 50,2,1
+Brand F,Type E,under 10,162,76
+Brand F,Type F,10 to 20,634,395
+Brand F,Type F,20 to 30,4,1
+Brand F,Type F,under 10,470,186
+Brand F,Type G,10 to 20,510,227
+Brand F,Type G,20 to 30,93,47
+Brand F,Type G,under 10,296,105
+Brand F,Type H,10 to 20,2053,936
+Brand F,Type H,under 10,3015,1082
+Brand F,Type I,10 to 20,703,405
+Brand F,Type I,20 to 30,796,478
+Brand F,Type I,under 10,185,96
+Brand F,Type J,10 to 20,7705,3763
+Brand F,Type J,20 to 30,4454,2508
+Brand F,Type J,30 to 50,2752,1787
+Brand F,Type J,50 and more,376,251
+Brand F,Type J,under 10,5883,2380
+Brand G,Type A,10 to 20,164,76
+Brand G,Type A,20 to 30,9,6
+Brand G,Type A,30 to 50,2,1
+Brand G,Type B,10 to 20,107,61
+Brand G,Type B,20 to 30,243,124
+Brand G,Type B,30 to 50,1,1
+Brand G,Type B,50 and more,1,0
+Brand G,Type C,20 to 30,13,6
+Brand G,Type C,30 to 50,68,37
+Brand G,Type C,50 and more,396,246
+Brand G,Type F,10 to 20,236,103
+Brand G,Type F,20 to 30,853,393
+Brand G,Type F,30 to 50,121,45
+Brand G,Type F,under 10,1,0
+Brand G,Type G,20 to 30,169,63
+Brand G,Type G,30 to 50,3804,1706
+Brand G,Type G,50 and more,1370,728
+Brand G,Type H,10 to 20,2239,772
+Brand G,Type H,20 to 30,1790,752
+Brand G,Type H,30 to 50,833,396
+Brand G,Type H,50 and more,13,8
+Brand G,Type H,under 10,58,21
+Brand G,Type I,10 to 20,14,9
+Brand G,Type I,30 to 50,9,6
+Brand G,Type I,50 and more,126,71
+Brand G,Type J,10 to 20,2708,845
+Brand G,Type J,20 to 30,2582,1102
+Brand G,Type J,30 to 50,6071,2982
+Brand G,Type J,50 and more,8423,4119
+Brand G,Type J,under 10,580,153
+Brand H,Jeans,10 to 20,6809,4611
+Brand H,Jeans,20 to 30,3238,2314
+Brand H,Jeans,30 to 50,44,25
+Brand H,Jeans,under 10,475,326
+Brand H,Type A,10 to 20,128,74
+Brand H,Type A,20 to 30,7,2
+Brand H,Type A,under 10,421,214
+Brand H,Type B,10 to 20,1148,662
+Brand H,Type B,20 to 30,78,50
+Brand H,Type B,30 to 50,1,0
+Brand H,Type B,under 10,201,107
+Brand H,Type C,10 to 20,724,420
+Brand H,Type C,20 to 30,1103,652
+Brand H,Type C,30 to 50,226,144
+Brand H,Type C,50 and more,8,6
+Brand H,Type D,10 to 20,601,295
+Brand H,Type D,20 to 30,106,61
+Brand H,Type D,under 10,115,38
+Brand H,Type E,10 to 20,1056,580
+Brand H,Type E,20 to 30,292,168
+Brand H,Type E,30 to 50,2,1
+Brand H,Type E,under 10,6,6
+Brand H,Type F,10 to 20,273,162
+Brand H,Type F,20 to 30,12,6
+Brand H,Type F,under 10,288,141
+Brand H,Type G,10 to 20,424,193
+Brand H,Type G,20 to 30,37,15
+Brand H,Type G,30 to 50,3,1
+Brand H,Type G,under 10,70,28
+Brand H,Type H,10 to 20,461,159
+Brand H,Type H,under 10,798,311
+Brand H,Type I,10 to 20,737,463
+Brand H,Type I,20 to 30,427,226
+Brand H,Type I,under 10,6,3
+Brand H,Type J,10 to 20,3563,1791
+Brand H,Type J,20 to 30,1171,626
+Brand H,Type J,30 to 50,513,373
+Brand H,Type J,50 and more,26,22
+Brand H,Type J,under 10,707,387
+Brand I,Jeans,10 to 20,13769,8441
+Brand I,Jeans,20 to 30,9150,6124
+Brand I,Jeans,30 to 50,139,94
+Brand I,Jeans,under 10,83,36
+Brand I,Type A,10 to 20,46,30
+Brand I,Type A,under 10,173,92
+Brand I,Type B,10 to 20,2501,1633
+Brand I,Type B,20 to 30,267,178
+Brand I,Type B,30 to 50,1,1
+Brand I,Type B,under 10,345,204
+Brand I,Type C,10 to 20,148,94
+Brand I,Type C,20 to 30,550,299
+Brand I,Type C,30 to 50,1346,882
+Brand I,Type C,50 and more,262,183
+Brand I,Type D,10 to 20,1660,773
+Brand I,Type D,20 to 30,175,81
+Brand I,Type D,30 to 50,1,0
+Brand I,Type D,under 10,218,114
+Brand I,Type E,10 to 20,1340,705
+Brand I,Type E,20 to 30,349,213
+Brand I,Type E,30 to 50,60,35
+Brand I,Type E,under 10,165,90
+Brand I,Type F,10 to 20,598,323
+Brand I,Type F,under 10,40,17
+Brand I,Type G,10 to 20,995,456
+Brand I,Type G,under 10,157,73
+Brand I,Type H,10 to 20,395,179
+Brand I,Type H,under 10,1648,853
+Brand I,Type I,10 to 20,3682,2360
+Brand I,Type I,20 to 30,872,592
+Brand I,Type I,30 to 50,22,10
+Brand I,Type I,under 10,136,89
+Brand I,Type J,10 to 20,5317,2820
+Brand I,Type J,20 to 30,2270,1412
+Brand I,Type J,30 to 50,2054,1385
+Brand I,Type J,50 and more,162,121
+Brand I,Type J,under 10,1869,869
+Brand J,Jeans,10 to 20,910,613
+Brand J,Jeans,20 to 30,1602,1098
+Brand J,Jeans,30 to 50,15329,10099
+Brand J,Jeans,50 and more,26,19
+Brand J,Jeans,under 10,10,5
+Brand J,Type A,10 to 20,228,129
+Brand J,Type A,20 to 30,109,78
+Brand J,Type A,under 10,361,139
+Brand J,Type B,10 to 20,3237,2156
+Brand J,Type B,20 to 30,2910,2044
+Brand J,Type B,30 to 50,5386,3792
+Brand J,Type B,50 and more,516,407
+Brand J,Type B,under 10,330,189
+Brand J,Type C,10 to 20,138,67
+Brand J,Type C,20 to 30,404,253
+Brand J,Type C,30 to 50,913,559
+Brand J,Type C,50 and more,842,540
+Brand J,Type D,10 to 20,802,474
+Brand J,Type D,20 to 30,1086,537
+Brand J,Type D,30 to 50,688,345
+Brand J,Type D,under 10,285,185
+Brand J,Type E,10 to 20,429,251
+Brand J,Type E,20 to 30,1036,645
+Brand J,Type E,30 to 50,546,337
+Brand J,Type E,50 and more,10,7
+Brand J,Type E,under 10,8,4
+Brand J,Type F,10 to 20,323,178
+Brand J,Type F,20 to 30,94,62
+Brand J,Type F,30 to 50,19,12
+Brand J,Type F,under 10,89,37
+Brand J,Type G,10 to 20,651,319
+Brand J,Type G,20 to 30,315,164
+Brand J,Type G,30 to 50,188,102
+Brand J,Type G,under 10,305,135
+Brand J,Type H,10 to 20,2083,965
+Brand J,Type H,20 to 30,440,244
+Brand J,Type H,under 10,2141,890
+Brand J,Type I,10 to 20,1374,819
+Brand J,Type I,20 to 30,1927,1245
+Brand J,Type I,30 to 50,2336,1505
+Brand J,Type I,under 10,48,34
+Brand J,Type J,10 to 20,7267,3791
+Brand J,Type J,20 to 30,6422,3788
+Brand J,Type J,30 to 50,4131,2581
+Brand J,Type J,50 and more,1225,878
+Brand J,Type J,under 10,5437,1901
+Brand K,Jeans,10 to 20,15884,10745
+Brand K,Jeans,20 to 30,18892,12760
+Brand K,Jeans,30 to 50,15864,10862
+Brand K,Jeans,50 and more,4436,3058
+Brand K,Jeans,under 10,696,483
+Brand K,Type A,10 to 20,10600,6015
+Brand K,Type A,20 to 30,2535,1636
+Brand K,Type A,30 to 50,786,550
+Brand K,Type A,50 and more,172,114
+Brand K,Type A,under 10,7691,3997
+Brand K,Type B,10 to 20,41195,27184
+Brand K,Type B,20 to 30,38171,26604
+Brand K,Type B,30 to 50,30556,22830
+Brand K,Type B,50 and more,24840,20015
+Brand K,Type B,under 10,8873,5187
+Brand K,Type C,10 to 20,1230,621
+Brand K,Type C,20 to 30,3122,1830
+Brand K,Type C,30 to 50,8447,5249
+Brand K,Type C,50 and more,12525,8026
+Brand K,Type C,under 10,42,25
+Brand K,Type D,10 to 20,18710,8939
+Brand K,Type D,20 to 30,11813,6105
+Brand K,Type D,30 to 50,4240,2292
+Brand K,Type D,50 and more,856,463
+Brand K,Type D,under 10,2187,932
+Brand K,Type E,10 to 20,6971,3962
+Brand K,Type E,20 to 30,8944,5033
+Brand K,Type E,30 to 50,4607,2666
+Brand K,Type E,50 and more,2595,1487
+Brand K,Type E,under 10,418,202
+Brand K,Type F,10 to 20,10548,5242
+Brand K,Type F,20 to 30,4603,2417
+Brand K,Type F,30 to 50,1281,690
+Brand K,Type F,50 and more,119,73
+Brand K,Type F,under 10,3740,1740
+Brand K,Type G,10 to 20,7913,3720
+Brand K,Type G,20 to 30,6309,3106
+Brand K,Type G,30 to 50,8578,4304
+Brand K,Type G,50 and more,3017,1483
+Brand K,Type G,under 10,1690,799
+Brand K,Type H,10 to 20,39169,16977
+Brand K,Type H,20 to 30,18226,7825
+Brand K,Type H,30 to 50,7717,3287
+Brand K,Type H,50 and more,819,415
+Brand K,Type H,under 10,18100,7464
+Brand K,Type I,10 to 20,9290,6008
+Brand K,Type I,20 to 30,13515,9125
+Brand K,Type I,30 to 50,9056,6065
+Brand K,Type I,50 and more,2231,1519
+Brand K,Type I,under 10,1038,628
+Brand K,Type J,10 to 20,146819,65268
+Brand K,Type J,20 to 30,88453,44480
+Brand K,Type J,30 to 50,75208,39712
+Brand K,Type J,50 and more,51691,28402
+Brand K,Type J,under 10,111965,31369
