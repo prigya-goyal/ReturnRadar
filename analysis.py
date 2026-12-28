@@ -26,6 +26,17 @@ def by_price(purchases, brand, product_type):
     return table
 
 
+def avoidable(prices, brand):
+    """Returns the brand would not have had at the rate of the other brands in the same price range.
+
+    `prices` comes from by_price. A negative number means the brand is already better.
+    """
+    wide = prices.pivot(index="price_band", columns="who", values=["purchases", "returns"]).dropna()
+    others = wide["returns"]["All other brands"] / wide["purchases"]["All other brands"]
+    result = wide["returns"][brand] - wide["purchases"][brand] * others
+    return result.sort_values(ascending=False)
+
+
 def reason_shares(reasons, brand, product_type):
     """What share of returns has each reason, for one brand and for all other brands."""
     rows = reasons[reasons["product_type"] == product_type]

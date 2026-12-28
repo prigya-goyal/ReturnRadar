@@ -8,7 +8,7 @@ import streamlit as st
 
 from alarm.detect import daily_rates, first_days, likely_cause
 from alarm.simulate import make_store
-from analysis import by_price, compare, reason_shares, with_expected
+from analysis import avoidable, by_price, compare, reason_shares, with_expected
 
 RESULTS = Path(__file__).parent / "results"
 BLUE, ORANGE, GRAY, RED, INK, GRID = "#257de0", "#f47230", "#b4b4b4", "#dc3c3d", "#666666", "#e7e7e7"
@@ -114,6 +114,22 @@ def show_one_brand(purchases, reasons):
     if brand in wide and len(wide):
         higher = int((wide[brand] > wide["All other brands"]).sum())
         st.write(f"{brand} has a higher return rate in **{higher} of {len(wide)}** price ranges.")
+
+        st.subheader("What to check first")
+        saved = avoidable(prices, brand)
+        total = saved[saved > 0].sum()
+        if total < 1:
+            st.write(f"{brand} does not return more than the other brands here. Look at another product type.")
+        else:
+            cost = st.number_input("Cost of one return in pounds (your own assumption, not from the data)",
+                                   min_value=0.0, value=5.0, step=1.0)
+            st.write(f"At the return rate of the other brands in the same price range, {brand} would have had about "
+                     f"**{total:,.0f} fewer returns** of {product_type}. At {cost:,.2f} pounds each, that is "
+                     f"**{total * cost:,.0f} pounds**.")
+            st.write(f"Start with the items priced **{saved.index[0]} pounds**: they make up {saved.iloc[0]:,.0f} of these "
+                     f"returns. Check the size guide, the photos and the quality of the items returned most.")
+            st.caption("This number is different from the extra returns in the first chart. There, the normal rate includes "
+                       "all brands and all prices. Here, the brand is compared only with other brands at a similar price.")
 
     st.subheader(f"{product_type}: do customers give different reasons?")
     st.write("ASOS replaced the reasons with letters and did not publish what they mean. "

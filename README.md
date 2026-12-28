@@ -1,6 +1,12 @@
 # ReturnRadar
 
+[![Tests](https://github.com/prigya-goyal/ReturnRadar/actions/workflows/tests.yml/badge.svg)](https://github.com/prigya-goyal/ReturnRadar/actions/workflows/tests.yml)
+
+**Live website:** [returnradar-prigya.streamlit.app](https://returnradar-prigya.streamlit.app/). If it is asleep, press the button to wake it up.
+
 Finds where fashion returns come from, and what to look at first. It uses SQL on 2.8 million real purchases, and an alarm for sudden return spikes that is tested on simulated stores.
+
+![Extra returns by brand](images/brands.png)
 
 ## What the real data shows
 
@@ -14,6 +20,9 @@ Finds where fashion returns come from, and what to look at first. It uses SQL on
 - Brand I looked like a problem at first (60.2%). It only sells product types that come back often.
 - About 80% of Brand B's extra returns come from one product type, J.
 - The price does not explain it: Brand B's rate for type J is higher in all five price ranges, and the gap is largest above 50 pounds.
+- Customers of Brand B give almost the same mix of return reasons as other customers. It has more returns, not one unusual reason.
+
+**What to check first:** Brand B's type J items priced 20 to 30 pounds. The gap is larger above 50 pounds, but far more items are sold at 20 to 30, so they cause more than twice as many avoidable returns (about 5,500 against 2,500).
 
 ## The daily alarm
 
@@ -40,6 +49,8 @@ python run_sql.py sql/02_by_brand.sql # runs any query from the sql folder
 python export_results.py              # small totals for the website
 streamlit run app.py
 ```
+
+There is also an Excel version with live formulas: `excel/ReturnRadar.xlsx`, made by `make_excel.py`.
 
 Tests: `pip install -r requirements-dev.txt`, then `python -m pytest`. Alarm test: `python alarm/evaluate.py`.
 

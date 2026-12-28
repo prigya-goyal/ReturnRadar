@@ -7,7 +7,7 @@ import pytest
 sys.path.insert(0, str(Path(__file__).parent.parent))
 from alarm.detect import daily_rates, first_days, likely_cause
 from alarm.simulate import make_store
-from analysis import by_price, compare, reason_shares, with_expected
+from analysis import avoidable, by_price, compare, reason_shares, with_expected
 
 
 @pytest.fixture
@@ -26,6 +26,12 @@ def test_brand_is_compared_with_its_own_product_types(purchases):
 def test_price_comparison(purchases):
     table = by_price(purchases, "X", "Dress").set_index("who")["return_rate"]
     assert table.to_dict() == {"X": 80, "All other brands": 60}
+
+
+def test_avoidable_returns(purchases):
+    prices = by_price(purchases, "X", "Dress")
+    assert avoidable(prices, "X").to_dict() == {"under 10": pytest.approx(20)}
+    assert avoidable(by_price(purchases, "Y", "Dress"), "Y")["under 10"] == pytest.approx(-20)
 
 
 def test_reason_shares_add_up_to_100():
